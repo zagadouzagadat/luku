@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.register-form,.login-form{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    flex-wrap: wrap;
+    background-image: url("../images/background-two.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+@font-face{
+    src: url("../fonts/logo-font.ttf");
+    font-family: logo-font;
+}
+.head-logo h1{
+color: white;
+text-transform: uppercase;
+text-shadow: 5px 5px 5px black;
+font-weight: bold;
+font-size: 50px;
+font-family: logo-font;
+letter-spacing: 10px;
+}
+.register-form a, .login-form a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    border: 1px solid black; 
+    align-items: center;
+    padding: 10px 25px;
+    flex-shrink: 1;
+    border-radius: 25px;
+    font-size: large;
+    font-weight: bold;
+    text-align: center;
+    background-color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+.register-form a:hover,.login-form a:hover{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+.registerform-one, .loginform-one{
+    height: 40vh;
+    width: 70vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+   box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.579);
+}

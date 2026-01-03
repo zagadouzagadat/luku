@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    flex-shrink: 1;
+}
+@font-face{
+    src: url("fonts/logo-font.ttf");
+    font-family: logo-font;
+}
+span{
+    font-family: logo-font;
+    text-transform: uppercase;
+}
+.topnav{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    box-shadow: 0px 7px 5px #0000005b;
+    height: 27px;
+    
+}
+.account img{
+    width: 25px;
+}
+summary{
+    text-transform: uppercase;
+    border: 2px solid black;
+    padding: 7px 10px;
+    display: flex;
+    border-radius: 10px;
+    margin-bottom: 4px;
+}
+summary p{
+   font-size: small;
+   align-self: center;
+}
+.logregester a{
+    display: block;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: black;
+    font-size: small;
+    margin: 20px 0 ;
+    padding: 10px;
+    
+   
+}
+.logregester a:hover{
+    background-color: #80808089;
+   
+}
+.logregester {
+    padding: 5px 7px;
+    margin-top: 12px;
+    border-radius: 7px;
+    box-shadow: 0px 7px 5px #00000088;
+    height: 8em;
+    min-width: 10vw;
+    background-color: white;
+    position: fixed;
+    
+}
+.register, .login{
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+/**********END OF NAVBAR***************/
+.container{
+    background-image: url("images/background.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+    height: 85vh;
+    flex-grow: 5;
+}
+.container{
+    margin: 0 auto;
+}
+.container-content h1{
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    padding: 25px;
+}
+.container-content p{
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    padding: 25px;
+}
+.btn button{
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    color:black;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 1px solid red;
+    margin: 10px 10px; 
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex: 1 1 200;
+}
+button:hover{
+    background:black;
+    color: white;
+    border: 1px solid white;
+}
+.btn{
+    padding: 25px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex: 1 1 200;
+}
+/*******END OF THE CONTAINER*******/
+
+.head-style h2{
+    font-family:'Courier New', Courier, monospace ;
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.container-two{
+   padding: 25px;
+}
+.galary img{
+    width: 250px;
+    height: 250px;
+    margin: 10px 10px;
+}
+/*****END OF CONTAINER-TWO******/
+.populer-items h1{
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(5, 5, 5);
+    text-align: center;
+}
+
+.populer{
+    padding: 45px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    flex-shrink: 1;
+    flex-basis: 500px;
+    gap: 15px;
+}
+.populer-one{
+    padding: 10px 15px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.545);
+    border-radius: 10px;
+}
+.populer-one:hover{
+    transform: scale(1.05);
+}
+.populer-one p{
+    text-align: center;
+    margin-top: 7px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+.populer-one img{
+  height: 15em;
+  width: 15em;
+}
+.populer-one em{
+    color: #ff0000;
+}
+.btn-two{
+display: flex;
+justify-content: space-around;
+margin-top: 5px;
+}
+.btn-two button{
+    padding: 5px 10px;
+    border-radius: 10px;
+    text-transform: uppercase;
+}
+
+/*****END OF POPULER******/
+.container-three{  
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 30px;
+    padding: 25px;
+    background-color: rgba(128, 128, 128, 0.586);
+ 
+
+}
+.content-one h2{
+    text-transform: uppercase;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    padding: 2px;
+    
+}
+.content-one{
+    flex-shrink: 1;
+    flex-basis: 500px;
+    height: 20em;
+    width: 15em;
+    box-shadow: 0px 5px 5px #0000008a;
+}
+.content-img img{
+    width: 300px;
+    height: 300px;
+    flex-shrink: 1;
+    position: inherit;
+    flex-basis: 400px;
+}
+.content-one p{
+    padding: 2;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+/*******END OF CONTAINER******/
+/*******START FOOTER*********/
+.main-footer{
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4em;
+    
+}
+.footer-content-one h1{
+    margin: 10px 0px 0px 20px;
+    text-transform: uppercase;
+    color: white;
+    text-align: center;
+}
+.footer-content-one p{
+    margin: 10px 0px 0px 20px;
+    color: white;
+}
+.footer-content-one{
+    flex-shrink: 1;
+    flex-basis: 500px;
+    width: 20em;
+    padding: 25px;
+    height: 150px;
+}
+.footer-social-media img{
+    width: 25px;
+    margin-top: 15px;
+    margin: 0 auto;
+}
+.footer-social-media h3{
+    color: white;
+    text-transform: uppercase;
+    font-size: small;
+    text-align: center;
+}
+.footer-social-media a{
+    margin: 0 10px;
+}
+.footer-social-media{
+    padding: 25px;
+    
+}
+.footer-product,.footer-company,.footer-resources{
+    padding: 25px;
+}
+.footer-product a,.footer-company a,.footer-resources a{
+color: white;
+display: block;
+margin: 10px 0;
+text-decoration: none;
+
+}
+.footer-product h4, .footer-company h4,.footer-resources h4{
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+    display: block;
+    margin: 10px 0;
+    margin-top: 20px;
+}
+.footer-two{
+    background-color: black;
+    height: 20vh;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.footer-two h4{
+    margin-top:15px;
+    text-align: center;
+   text-transform: uppercase;
+   color: white;
+   align-items: center;
+}
+.footer-two p{
+    color: white;
+    font-weight: lighter;
+    text-align: center;
+    
+}
+.footer-two a{
+    color: white;
+    font-weight: lighter;
+    text-decoration: none;
+    
+}
+/*******END OF FOOTER*******/
